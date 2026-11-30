@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:layout_margin="60dp"
+    android:orientation="vertical"
+    android:background="#FDFDFD">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Estas jugando Mi Ahorcadito, Tienes 6 intentos:"
+        android:id="@+id/perdiste"
+        android:layout_gravity="center"
+        android:textSize="22dp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/imagenproyectada"
+        android:src="@drawable/ahorcado0"
+        android:layout_gravity="center"
+        android:layout_marginTop="15dp" />
+
+    <TextView
+        android:id="@+id/palabrin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        android:layout_marginTop="10dp"
+        android:text="_ _ _ _ _"
+        android:textSize="30sp" />
+
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/palabritaemergente"
+        android:layout_margin="39dp"
+        android:hint="Intenta"
+        android:textSize="15sp"
+        android:layout_gravity="center"
+        android:inputType="textPersonName|textNoSuggestions"
+        android:maxLength="1" />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/adivina"
+        android:layout_gravity="center"
+        android:text="A ver tu intentito"
+        android:textStyle="bold"
+        android:backgroundTint="#BF85D3" />
+
+</LinearLayout>
